@@ -1,5 +1,5 @@
 {
-  "reportDate": "2026-12-02",
+  "reportDate": "2026-12-03",
   "status": "云端自动更新完成。采集 10 条公开源候选，生成 Top10。",
   "sources": [
     [
@@ -17,7 +17,7 @@
     [
       "GDELT US News",
       "失败",
-      "fetch failed",
+      "HTTP 429",
       "https://api.gdeltproject.org/api/v2/doc/doc?query=United%20States&mode=ArtList&format=json&maxrecords=50&sort=HybridRel"
     ],
     [
@@ -29,86 +29,8 @@
   ],
   "trends": [
     {
-      "id": "chiefs-bengals-nfl-schedule-change",
-      "name": "chiefs bengals nfl schedule change",
-      "platforms": "Google Trends, X, TikTok, Instagram, YouTube",
-      "category": "NFL / 球队动态 / 球迷讨论",
-      "heat": 83,
-      "viral": 8,
-      "commerce": 8,
-      "longTerm": 8,
-      "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「chiefs bengals nfl schedule change」是体育赛事/球队/球员相关搜索上升，用户核心需求是赛程、结果、首发、伤病、晋级条件和球迷争议；适合做解释卡、赛前预测、赛后评分和观赛/周边承接。",
-      "persona": "NFL 球迷、球队粉丝、Fantasy Football 玩家、球衣和周边消费者。",
-      "age": "18-49 岁为主。",
-      "countriesText": "美国、加拿大、英国、墨西哥、德国、澳大利亚。",
-      "interests": "chiefs bengals nfl schedule change, NFL / 球队动态 / 球迷讨论, social trend, viral discussion",
-      "spending": "高；球衣、帽子、Fantasy 工具、会员订阅、比赛门票和观赛用品可承接。",
-      "ageBuckets": {
-        "13-17": 8,
-        "18-24": 30,
-        "25-34": 34,
-        "35-44": 18,
-        "45+": 10
-      },
-      "countries": {
-        "美国": 100,
-        "加拿大": 38,
-        "英国": 26,
-        "墨西哥": 22,
-        "德国": 18,
-        "澳大利亚": 14
-      },
-      "playbook": {
-        "tiktok": "做训练营/交易/伤病/赛程的 30 秒解释，结尾问球迷新赛季预期。",
-        "instagram": "Carousel 做阵容深度图、赛程、球员变动和球迷穿搭。",
-        "x": "实时跟进记者源、球队公告、伤病和球迷情绪。",
-        "store": "球衣、帽子、Fantasy draft kit、观赛用品和球队专题页。"
-      },
-      "score": 8.1
-    },
-    {
-      "id": "spider-man-brand-new-day-netflix",
-      "name": "spider-man brand new day netflix",
-      "platforms": "Google Trends, TikTok, Instagram, X, YouTube",
-      "category": "娱乐 / 影视音乐 / 粉圈讨论",
-      "heat": 89,
-      "viral": 9,
-      "commerce": 6,
-      "longTerm": 7,
-      "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「spider-man brand new day netflix」是娱乐人物或作品相关搜索上升，用户想知道“为什么突然火、发生了什么、有哪些片段可看”；适合做时间线、作品盘点、粉圈反应和穿搭/美妆/歌单承接。",
-      "persona": "娱乐八卦受众、粉圈用户、影视剧观众、音乐用户、穿搭和美妆消费人群。",
-      "age": "16-34 岁传播最活跃。",
-      "countriesText": "美国、英国、加拿大、澳大利亚、菲律宾、巴西。",
-      "interests": "spider-man brand new day netflix, 娱乐 / 影视音乐 / 粉圈讨论, social trend, viral discussion",
-      "spending": "中；可承接穿搭、美妆、歌单、周边、会员订阅和社群。",
-      "ageBuckets": {
-        "13-17": 8,
-        "18-24": 30,
-        "25-34": 34,
-        "35-44": 18,
-        "45+": 10
-      },
-      "countries": {
-        "美国": 100,
-        "英国": 48,
-        "加拿大": 36,
-        "澳大利亚": 30,
-        "菲律宾": 26,
-        "巴西": 22
-      },
-      "playbook": {
-        "tiktok": "用 15-30 秒讲清冲突点、名场面或争议，结尾让用户站队。",
-        "instagram": "Carousel 做角色关系图、红黑榜、穿搭同款和剧情时间线。",
-        "x": "跟进实时热梗、粉圈争议和官方物料，注意事实与猜测分层。",
-        "store": "穿搭同款、美妆清单、歌单、周边、剧情复盘专题和 newsletter。"
-      },
-      "score": 7.9
-    },
-    {
-      "id": "tim-teter",
-      "name": "tim teter",
+      "id": "cortez-masto",
+      "name": "cortez masto",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 99,
@@ -116,11 +38,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「tim teter」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「cortez masto」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "tim teter, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "cortez masto, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -146,8 +68,8 @@
       "score": 7.6
     },
     {
-      "id": "line-of-fire",
-      "name": "line of fire",
+      "id": "john-kennedy-senator",
+      "name": "john kennedy senator",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 98,
@@ -155,11 +77,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「line of fire」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「john kennedy senator」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "line of fire, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "john kennedy senator, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -185,8 +107,47 @@
       "score": 7.6
     },
     {
-      "id": "trend-1796214913672",
-      "name": "沈晓明",
+      "id": "child-actor",
+      "name": "child actor",
+      "platforms": "Google Trends, Reddit, X, News",
+      "category": "综合热点 / 社交讨论 / 内容机会",
+      "heat": 95,
+      "viral": 7,
+      "commerce": 6,
+      "longTerm": 6,
+      "source": "https://trends.google.com/trending/rss?geo=US",
+      "opportunity": "「child actor」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
+      "age": "18-44 岁为主。",
+      "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
+      "interests": "child actor, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
+      "ageBuckets": {
+        "13-17": 8,
+        "18-24": 30,
+        "25-34": 34,
+        "35-44": 18,
+        "45+": 10
+      },
+      "countries": {
+        "美国": 100,
+        "加拿大": 32,
+        "英国": 30,
+        "澳大利亚": 22,
+        "印度": 18,
+        "巴西": 14
+      },
+      "playbook": {
+        "tiktok": "先做 3 秒钩子解释为什么突然火，再给背景、争议点和评论问题。",
+        "instagram": "Carousel 做信息卡、时间线、关键观点和可保存清单。",
+        "x": "跟进源头、事实更新和社区讨论，避免无来源扩散。",
+        "store": "用 newsletter、资料包、垂类清单或工具页承接。"
+      },
+      "score": 7.5
+    },
+    {
+      "id": "personality",
+      "name": "personality",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 92,
@@ -194,11 +155,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「沈晓明」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「personality」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "沈晓明, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "personality, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -224,8 +185,47 @@
       "score": 7.4
     },
     {
-      "id": "laura-rutledge",
-      "name": "laura rutledge",
+      "id": "rickie-fowler",
+      "name": "rickie fowler",
+      "platforms": "Google Trends, Reddit, X, News",
+      "category": "综合热点 / 社交讨论 / 内容机会",
+      "heat": 89,
+      "viral": 7,
+      "commerce": 6,
+      "longTerm": 6,
+      "source": "https://trends.google.com/trending/rss?geo=US",
+      "opportunity": "「rickie fowler」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
+      "age": "18-44 岁为主。",
+      "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
+      "interests": "rickie fowler, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
+      "ageBuckets": {
+        "13-17": 8,
+        "18-24": 30,
+        "25-34": 34,
+        "35-44": 18,
+        "45+": 10
+      },
+      "countries": {
+        "美国": 100,
+        "加拿大": 32,
+        "英国": 30,
+        "澳大利亚": 22,
+        "印度": 18,
+        "巴西": 14
+      },
+      "playbook": {
+        "tiktok": "先做 3 秒钩子解释为什么突然火，再给背景、争议点和评论问题。",
+        "instagram": "Carousel 做信息卡、时间线、关键观点和可保存清单。",
+        "x": "跟进源头、事实更新和社区讨论，避免无来源扩散。",
+        "store": "用 newsletter、资料包、垂类清单或工具页承接。"
+      },
+      "score": 7.3
+    },
+    {
+      "id": "vans-nettspend",
+      "name": "vans nettspend",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 86,
@@ -233,11 +233,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「laura rutledge」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「vans nettspend」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "laura rutledge, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "vans nettspend, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -263,21 +263,21 @@
       "score": 7.2
     },
     {
-      "id": "weather-houston",
-      "name": "weather houston",
-      "platforms": "Google Trends, X, Local News, Reddit",
-      "category": "本地新闻 / 城市话题 / 社区关注",
-      "heat": 95,
-      "viral": 6,
-      "commerce": 5,
+      "id": "thom-tillis",
+      "name": "thom tillis",
+      "platforms": "Google Trends, Reddit, X, News",
+      "category": "综合热点 / 社交讨论 / 内容机会",
+      "heat": 83,
+      "viral": 7,
+      "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「weather houston」是本地地名或社区事件搜索上升，必须先核验事件源，再做地点、影响、时间线和资源清单；适合本地资讯号，不适合硬带货。",
-      "persona": "本地居民、家庭用户、社区新闻关注者、城市生活内容受众。",
-      "age": "25-54 岁为主。",
-      "countriesText": "美国为核心，按城市/州扩散。",
-      "interests": "weather houston, 本地新闻 / 城市话题 / 社区关注, social trend, viral discussion",
-      "spending": "中低；适合本地清单、地图、服务信息和 newsletter，不适合硬带货。",
+      "opportunity": "「thom tillis」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
+      "age": "18-44 岁为主。",
+      "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
+      "interests": "thom tillis, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
         "18-24": 30,
@@ -287,20 +287,23 @@
       },
       "countries": {
         "美国": 100,
-        "加拿大": 8,
-        "英国": 5
+        "加拿大": 32,
+        "英国": 30,
+        "澳大利亚": 22,
+        "印度": 18,
+        "巴西": 14
       },
       "playbook": {
-        "tiktok": "先讲清地点、事件、影响人群和下一步看什么，避免无来源猜测。",
-        "instagram": "Carousel 做时间线、地图、本地资源和 FAQ。",
-        "x": "只转官方/本地媒体源，标注未确认信息。",
-        "store": "本地资源页、地图、服务清单、社区 newsletter。"
+        "tiktok": "先做 3 秒钩子解释为什么突然火，再给背景、争议点和评论问题。",
+        "instagram": "Carousel 做信息卡、时间线、关键观点和可保存清单。",
+        "x": "跟进源头、事实更新和社区讨论，避免无来源扩散。",
+        "store": "用 newsletter、资料包、垂类清单或工具页承接。"
       },
-      "score": 7
+      "score": 7.1
     },
     {
-      "id": "sirius-xm",
-      "name": "sirius xm",
+      "id": "senator-tillis",
+      "name": "senator tillis",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 80,
@@ -308,11 +311,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「sirius xm」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「senator tillis」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "sirius xm, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "senator tillis, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -338,8 +341,8 @@
       "score": 7
     },
     {
-      "id": "fujifilm-xt6",
-      "name": "fujifilm xt6",
+      "id": "aaron-rodgers-tom-brady-feud",
+      "name": "aaron rodgers tom brady feud",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 77,
@@ -347,11 +350,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「fujifilm xt6」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「aaron rodgers tom brady feud」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "fujifilm xt6, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "aaron rodgers tom brady feud, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -377,8 +380,8 @@
       "score": 6.8
     },
     {
-      "id": "the-rookie",
-      "name": "the rookie",
+      "id": "supreme",
+      "name": "supreme",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 74,
@@ -386,11 +389,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「the rookie」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「supreme」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "the rookie, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "supreme, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
