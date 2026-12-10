@@ -1,5 +1,5 @@
 {
-  "reportDate": "2026-12-08",
+  "reportDate": "2026-12-10",
   "status": "云端自动更新完成。采集 10 条公开源候选，生成 Top10。",
   "sources": [
     [
@@ -17,7 +17,7 @@
     [
       "GDELT US News",
       "失败",
-      "HTTP 429",
+      "fetch failed",
       "https://api.gdeltproject.org/api/v2/doc/doc?query=United%20States&mode=ArtList&format=json&maxrecords=50&sort=HybridRel"
     ],
     [
@@ -29,8 +29,125 @@
   ],
   "trends": [
     {
-      "id": "aldo-de-nigris",
-      "name": "aldo de nigris",
+      "id": "western-oregon-wolves-men-apos-s-basketball-vs-oregon-ducks-men-",
+      "name": "western oregon wolves men&apos;s basketball vs oregon ducks men&apos;s basketball",
+      "platforms": "Google Trends, X, TikTok, Instagram, YouTube",
+      "category": "NBA / 交易 / 球迷讨论",
+      "heat": 98,
+      "viral": 9,
+      "commerce": 9,
+      "longTerm": 8,
+      "source": "https://trends.google.com/trending/rss?geo=US",
+      "opportunity": "「western oregon wolves men&apos;s basketball vs oregon ducks men&apos;s basketball」是体育赛事/球队/球员相关搜索上升，用户核心需求是赛程、结果、首发、伤病、晋级条件和球迷争议；适合做解释卡、赛前预测、赛后评分和观赛/周边承接。",
+      "persona": "NBA 球迷、球队粉丝、篮球播客受众、球鞋球衣和收藏卡消费者。",
+      "age": "16-39 岁为主。",
+      "countriesText": "美国、加拿大、菲律宾、英国、澳大利亚、日本。",
+      "interests": "western oregon wolves men&apos;s basketball vs oregon ducks men&apos;s basketball, NBA / 交易 / 球迷讨论, social trend, viral discussion",
+      "spending": "高；球衣、球鞋、收藏卡、会员订阅和球星周边转化都强。",
+      "ageBuckets": {
+        "13-17": 8,
+        "18-24": 30,
+        "25-34": 34,
+        "35-44": 18,
+        "45+": 10
+      },
+      "countries": {
+        "美国": 100,
+        "加拿大": 58,
+        "菲律宾": 54,
+        "英国": 36,
+        "澳大利亚": 32,
+        "日本": 26
+      },
+      "playbook": {
+        "tiktok": "把消息分成已确认、可靠记者、球迷流言三层，再做阵容模拟。",
+        "instagram": "Carousel 做交易评级、薪资空间和球员适配度；Stories 做投票。",
+        "x": "只引用源头记者和官方账号，实时更新签约、筹码和球迷情绪。",
+        "store": "球星球衣、球鞋、收藏卡、球队海报、交易追踪 newsletter。"
+      },
+      "score": 9.1
+    },
+    {
+      "id": "loyola-marymount-basketball",
+      "name": "loyola marymount basketball",
+      "platforms": "Google Trends, X, TikTok, Instagram, YouTube",
+      "category": "NBA / 交易 / 球迷讨论",
+      "heat": 83,
+      "viral": 9,
+      "commerce": 9,
+      "longTerm": 8,
+      "source": "https://trends.google.com/trending/rss?geo=US",
+      "opportunity": "「loyola marymount basketball」是体育赛事/球队/球员相关搜索上升，用户核心需求是赛程、结果、首发、伤病、晋级条件和球迷争议；适合做解释卡、赛前预测、赛后评分和观赛/周边承接。",
+      "persona": "NBA 球迷、球队粉丝、篮球播客受众、球鞋球衣和收藏卡消费者。",
+      "age": "16-39 岁为主。",
+      "countriesText": "美国、加拿大、菲律宾、英国、澳大利亚、日本。",
+      "interests": "loyola marymount basketball, NBA / 交易 / 球迷讨论, social trend, viral discussion",
+      "spending": "高；球衣、球鞋、收藏卡、会员订阅和球星周边转化都强。",
+      "ageBuckets": {
+        "13-17": 8,
+        "18-24": 30,
+        "25-34": 34,
+        "35-44": 18,
+        "45+": 10
+      },
+      "countries": {
+        "美国": 100,
+        "加拿大": 58,
+        "菲律宾": 54,
+        "英国": 36,
+        "澳大利亚": 32,
+        "日本": 26
+      },
+      "playbook": {
+        "tiktok": "把消息分成已确认、可靠记者、球迷流言三层，再做阵容模拟。",
+        "instagram": "Carousel 做交易评级、薪资空间和球员适配度；Stories 做投票。",
+        "x": "只引用源头记者和官方账号，实时更新签约、筹码和球迷情绪。",
+        "store": "球星球衣、球鞋、收藏卡、球队海报、交易追踪 newsletter。"
+      },
+      "score": 8.6
+    },
+    {
+      "id": "new-mexico-state-basketball",
+      "name": "new mexico state basketball",
+      "platforms": "Google Trends, X, TikTok, Instagram, YouTube",
+      "category": "NBA / 交易 / 球迷讨论",
+      "heat": 80,
+      "viral": 9,
+      "commerce": 9,
+      "longTerm": 8,
+      "source": "https://trends.google.com/trending/rss?geo=US",
+      "opportunity": "「new mexico state basketball」是体育赛事/球队/球员相关搜索上升，用户核心需求是赛程、结果、首发、伤病、晋级条件和球迷争议；适合做解释卡、赛前预测、赛后评分和观赛/周边承接。",
+      "persona": "NBA 球迷、球队粉丝、篮球播客受众、球鞋球衣和收藏卡消费者。",
+      "age": "16-39 岁为主。",
+      "countriesText": "美国、加拿大、菲律宾、英国、澳大利亚、日本。",
+      "interests": "new mexico state basketball, NBA / 交易 / 球迷讨论, social trend, viral discussion",
+      "spending": "高；球衣、球鞋、收藏卡、会员订阅和球星周边转化都强。",
+      "ageBuckets": {
+        "13-17": 8,
+        "18-24": 30,
+        "25-34": 34,
+        "35-44": 18,
+        "45+": 10
+      },
+      "countries": {
+        "美国": 100,
+        "加拿大": 58,
+        "菲律宾": 54,
+        "英国": 36,
+        "澳大利亚": 32,
+        "日本": 26
+      },
+      "playbook": {
+        "tiktok": "把消息分成已确认、可靠记者、球迷流言三层，再做阵容模拟。",
+        "instagram": "Carousel 做交易评级、薪资空间和球员适配度；Stories 做投票。",
+        "x": "只引用源头记者和官方账号，实时更新签约、筹码和球迷情绪。",
+        "store": "球星球衣、球鞋、收藏卡、球队海报、交易追踪 newsletter。"
+      },
+      "score": 8.5
+    },
+    {
+      "id": "david-letterman",
+      "name": "david letterman",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 99,
@@ -38,11 +155,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「aldo de nigris」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「david letterman」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "aldo de nigris, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "david letterman, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -68,47 +185,8 @@
       "score": 7.6
     },
     {
-      "id": "mackenzie-shirilla",
-      "name": "mackenzie shirilla",
-      "platforms": "Google Trends, Reddit, X, News",
-      "category": "综合热点 / 社交讨论 / 内容机会",
-      "heat": 98,
-      "viral": 7,
-      "commerce": 6,
-      "longTerm": 6,
-      "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「mackenzie shirilla」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
-      "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
-      "age": "18-44 岁为主。",
-      "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "mackenzie shirilla, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
-      "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
-      "ageBuckets": {
-        "13-17": 8,
-        "18-24": 30,
-        "25-34": 34,
-        "35-44": 18,
-        "45+": 10
-      },
-      "countries": {
-        "美国": 100,
-        "加拿大": 32,
-        "英国": 30,
-        "澳大利亚": 22,
-        "印度": 18,
-        "巴西": 14
-      },
-      "playbook": {
-        "tiktok": "先做 3 秒钩子解释为什么突然火，再给背景、争议点和评论问题。",
-        "instagram": "Carousel 做信息卡、时间线、关键观点和可保存清单。",
-        "x": "跟进源头、事实更新和社区讨论，避免无来源扩散。",
-        "store": "用 newsletter、资料包、垂类清单或工具页承接。"
-      },
-      "score": 7.6
-    },
-    {
-      "id": "millonarios-deportivo-cali",
-      "name": "millonarios - deportivo cali",
+      "id": "concerts",
+      "name": "concerts",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 95,
@@ -116,11 +194,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「millonarios - deportivo cali」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「concerts」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "millonarios - deportivo cali, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "concerts, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -146,8 +224,8 @@
       "score": 7.5
     },
     {
-      "id": "mitchell-robinson",
-      "name": "mitchell robinson",
+      "id": "nfr-round-7-results",
+      "name": "nfr round 7 results",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 92,
@@ -155,11 +233,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「mitchell robinson」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「nfr round 7 results」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "mitchell robinson, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "nfr round 7 results, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -185,47 +263,8 @@
       "score": 7.4
     },
     {
-      "id": "stargate-sg-1",
-      "name": "stargate sg-1",
-      "platforms": "Google Trends, Reddit, X, News",
-      "category": "综合热点 / 社交讨论 / 内容机会",
-      "heat": 89,
-      "viral": 7,
-      "commerce": 6,
-      "longTerm": 6,
-      "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「stargate sg-1」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
-      "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
-      "age": "18-44 岁为主。",
-      "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "stargate sg-1, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
-      "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
-      "ageBuckets": {
-        "13-17": 8,
-        "18-24": 30,
-        "25-34": 34,
-        "35-44": 18,
-        "45+": 10
-      },
-      "countries": {
-        "美国": 100,
-        "加拿大": 32,
-        "英国": 30,
-        "澳大利亚": 22,
-        "印度": 18,
-        "巴西": 14
-      },
-      "playbook": {
-        "tiktok": "先做 3 秒钩子解释为什么突然火，再给背景、争议点和评论问题。",
-        "instagram": "Carousel 做信息卡、时间线、关键观点和可保存清单。",
-        "x": "跟进源头、事实更新和社区讨论，避免无来源扩散。",
-        "store": "用 newsletter、资料包、垂类清单或工具页承接。"
-      },
-      "score": 7.3
-    },
-    {
-      "id": "stefan-vaaks",
-      "name": "stefan vaaks",
+      "id": "aaron-taylor-johnson",
+      "name": "aaron taylor johnson",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 86,
@@ -233,11 +272,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「stefan vaaks」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「aaron taylor johnson」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "stefan vaaks, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "aaron taylor johnson, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -263,21 +302,21 @@
       "score": 7.2
     },
     {
-      "id": "stuart-scott",
-      "name": "stuart scott",
-      "platforms": "Google Trends, Reddit, X, News",
-      "category": "综合热点 / 社交讨论 / 内容机会",
-      "heat": 83,
-      "viral": 7,
-      "commerce": 6,
+      "id": "los-angeles-dodgers",
+      "name": "los angeles dodgers",
+      "platforms": "Google Trends, X, Local News, Reddit",
+      "category": "本地新闻 / 城市话题 / 社区关注",
+      "heat": 89,
+      "viral": 6,
+      "commerce": 5,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「stuart scott」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
-      "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
-      "age": "18-44 岁为主。",
-      "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "stuart scott, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
-      "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
+      "opportunity": "「los angeles dodgers」是本地地名或社区事件搜索上升，必须先核验事件源，再做地点、影响、时间线和资源清单；适合本地资讯号，不适合硬带货。",
+      "persona": "本地居民、家庭用户、社区新闻关注者、城市生活内容受众。",
+      "age": "25-54 岁为主。",
+      "countriesText": "美国为核心，按城市/州扩散。",
+      "interests": "los angeles dodgers, 本地新闻 / 城市话题 / 社区关注, social trend, viral discussion",
+      "spending": "中低；适合本地清单、地图、服务信息和 newsletter，不适合硬带货。",
       "ageBuckets": {
         "13-17": 8,
         "18-24": 30,
@@ -287,62 +326,20 @@
       },
       "countries": {
         "美国": 100,
-        "加拿大": 32,
-        "英国": 30,
-        "澳大利亚": 22,
-        "印度": 18,
-        "巴西": 14
+        "加拿大": 8,
+        "英国": 5
       },
       "playbook": {
-        "tiktok": "先做 3 秒钩子解释为什么突然火，再给背景、争议点和评论问题。",
-        "instagram": "Carousel 做信息卡、时间线、关键观点和可保存清单。",
-        "x": "跟进源头、事实更新和社区讨论，避免无来源扩散。",
-        "store": "用 newsletter、资料包、垂类清单或工具页承接。"
+        "tiktok": "先讲清地点、事件、影响人群和下一步看什么，避免无来源猜测。",
+        "instagram": "Carousel 做时间线、地图、本地资源和 FAQ。",
+        "x": "只转官方/本地媒体源，标注未确认信息。",
+        "store": "本地资源页、地图、服务清单、社区 newsletter。"
       },
-      "score": 7.1
+      "score": 6.8
     },
     {
-      "id": "richard-karn",
-      "name": "richard karn",
-      "platforms": "Google Trends, Reddit, X, News",
-      "category": "综合热点 / 社交讨论 / 内容机会",
-      "heat": 80,
-      "viral": 7,
-      "commerce": 6,
-      "longTerm": 6,
-      "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「richard karn」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
-      "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
-      "age": "18-44 岁为主。",
-      "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "richard karn, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
-      "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
-      "ageBuckets": {
-        "13-17": 8,
-        "18-24": 30,
-        "25-34": 34,
-        "35-44": 18,
-        "45+": 10
-      },
-      "countries": {
-        "美国": 100,
-        "加拿大": 32,
-        "英国": 30,
-        "澳大利亚": 22,
-        "印度": 18,
-        "巴西": 14
-      },
-      "playbook": {
-        "tiktok": "先做 3 秒钩子解释为什么突然火，再给背景、争议点和评论问题。",
-        "instagram": "Carousel 做信息卡、时间线、关键观点和可保存清单。",
-        "x": "跟进源头、事实更新和社区讨论，避免无来源扩散。",
-        "store": "用 newsletter、资料包、垂类清单或工具页承接。"
-      },
-      "score": 7
-    },
-    {
-      "id": "grok-xrp-price-prediction",
-      "name": "grok xrp price prediction",
+      "id": "jeff-probst",
+      "name": "jeff probst",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 77,
@@ -350,11 +347,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「grok xrp price prediction」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「jeff probst」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "grok xrp price prediction, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "jeff probst, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
@@ -380,8 +377,8 @@
       "score": 6.8
     },
     {
-      "id": "am-rica-bucaramanga",
-      "name": "américa - bucaramanga",
+      "id": "robert-downey-jr",
+      "name": "robert downey jr",
       "platforms": "Google Trends, Reddit, X, News",
       "category": "综合热点 / 社交讨论 / 内容机会",
       "heat": 74,
@@ -389,11 +386,11 @@
       "commerce": 6,
       "longTerm": 6,
       "source": "https://trends.google.com/trending/rss?geo=US",
-      "opportunity": "「américa - bucaramanga」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
+      "opportunity": "「robert downey jr」是公开趋势里的上升搜索词，当前需要先回答用户最关心的三个问题：它是什么、为什么今天突然火、普通用户下一步要看什么；内容上先做背景解释和来源核验，再拆成短视频、图卡和专题页。",
       "persona": "热点关注用户、短视频浏览用户、资讯消费人群和可被垂类内容聚合的人群。",
       "age": "18-44 岁为主。",
       "countriesText": "美国、加拿大、英国、澳大利亚及英语内容市场。",
-      "interests": "américa - bucaramanga, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
+      "interests": "robert downey jr, 综合热点 / 社交讨论 / 内容机会, social trend, viral discussion",
       "spending": "中；需要先拆到具体垂类，再承接到清单、工具、周边或订阅。",
       "ageBuckets": {
         "13-17": 8,
